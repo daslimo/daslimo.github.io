@@ -22,8 +22,8 @@ main:
   - title: "Talks"
     url: /talks/    
 
-  - title: "Podcast"
-    url: /podcast/
+  # - title: "Podcast"
+  #   url: /podcast/
 
 
 
