@@ -18,7 +18,7 @@ redirect_from:
 
 
 </section>
-<section class="ugo-proof" aria-label="Career highlights"><div><strong>40+</strong><span>Publications</span></div><div><strong>14</strong><span>H-index</span></div><div><strong>IEEE TPAMI</strong><span>Publication Excellence</span><small>CORE A* · Impact Factor 23.6</small></div></section>
+<section class="ugo-proof" aria-label="Career highlights"><div><strong>40+</strong><span>Publications</span></div><div><strong>14</strong><span>H-index</span></div><div><strong>IEEE TPAMI</strong><span>Publication Excellence</span></div></section>
 
 
 
