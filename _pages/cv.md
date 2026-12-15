@@ -1,81 +1,18 @@
 ---
 layout: archive
-title: "Curriculum Vitae"
+title: Curriculum Vitae
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
+**Dr Ugochukwu Akpudo** — AI researcher, engineer and lecturer.
 
-Click [here](https://drive.google.com/file/d/1E-Bqzn5eV5E6jdW_iTVrG5wwo5fbZRTQ/view?usp=sharing) to request a copy of my complete CV.
+### Education
+- PhD, Artificial Intelligence — Griffith University (2026)
+- MEng, Mechanical, Aeronautical and Electronic Convergence Engineering — Kumoh National Institute of Technology (2021)
+- BEng, Mechanical and Production Engineering — Enugu State University of Science and Technology (2012)
 
-<html>
-  <body>
-    <h1>Resume</h1>
-    <object data="/files/Ugochukwu Akpudo's Resume.pdf" width="100%">
-      <p>Unable to display PDF file. <a href="/files/Ugochukwu Akpudo's Resume.pdf">Download</a> instead.</p>
-    </object>
-  </body>
-</html>
+[Request full CV](https://drive.google.com/file/d/1E-Bqzn5eV5E6jdW_iTVrG5wwo5fbZRTQ/view?usp=sharing){: .ugo-btn .primary}
 
-
-
-
-
-
-
-<!-- {% include base_path %}
-
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams -->
+[Download existing résumé](/files/Ugochukwu%20Akpudo%27s%20Resume.pdf) — archived version; qualifications may be outdated.

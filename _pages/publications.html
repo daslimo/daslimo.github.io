@@ -1,36 +1,13 @@
 ---
 layout: archive
-title: "Publications"
+title: Research & publications
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">View all my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<p>Selected research in trustworthy AI, computer vision and intelligent engineering. <a href="{{ site.author.googlescholar }}">Full publication record on Google Scholar</a>.</p>
+<label for="publication-search">Search publications</label><input id="publication-search" type="search" placeholder="Title, year, author or topic"><p id="publication-status" role="status"></p>
+<div class="ugo-publications">
+{% assign papers = site.publications | sort: 'date' | reverse %}
+{% for post in papers %}
+<article class="ugo-publication"><p class="ugo-kicker">{{ post.date | date: '%Y' }} · {{ post.category | replace: '_', ' ' }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.excerpt | markdownify | strip_html | truncatewords: 35 }}</p>{% if post.citation %}<p class="ugo-muted">{{ post.citation | escape }}</p>{% endif %}<div class="ugo-actions">{% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}{% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}{% if post.slidesurl %}<a href="{{ post.slidesurl }}">Slides</a>{% endif %}</div></article>
+{% endfor %}</div>

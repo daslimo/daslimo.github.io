@@ -8,13 +8,13 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "dark"
+site_theme               : "default"
 # theme                    : jekyll-theme-minimal
-title                    : "Home"
+title                    : "Ugo Akpudo"
 title_separator          : "-"
 name                     : &name "Ugochukwu Ejike Akpudo, PhD"
-description              : &description "personal description"
-url                      : https://ugoakpudo.com/ # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
+description              : &description "Dr Ugochukwu Akpudo — trustworthy AI, computer vision, intelligent engineering and higher education."
+url                      : https://ugoakpudo.com # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "daslimo.github.io"
 
@@ -23,12 +23,12 @@ repository               : "daslimo.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  name             : "Dr. Ugochukwu Akpudo, PhD"
+  name             : "Dr Ugochukwu Akpudo"
   avatar           : "bw_photo.jpg"
   pronouns         : # example: "she/her"  
-  bio              : "AI & Mech. Engineer | Scientist"
+  bio              : "AI researcher · Engineer · Lecturer"
   location         : "Brisbane, Australia"
-  employer         : "Griffith | EIT"
+  employer         : "Engineering Institute of Technology"
   uri              : # URL
   email            : "akpudougo@gmail.com" 
 

@@ -1,14 +1,8 @@
 ---
 layout: archive
-title: "Portfolio"
+title: Projects
 permalink: /portfolio/
-author_profile: true
+author_profile: false
 ---
-
-{% include base_path %}
-
-
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+<p>Selected research and engineering projects across AI, reliability and industrial systems.</p>
+<div class="ugo-grid two ugo-projects">{% for post in site.portfolio %}<article><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.excerpt | markdownify | strip_html | truncatewords: 42 }}</p><a href="{{ post.url | relative_url }}">View project</a></article>{% endfor %}</div>
