@@ -17,75 +17,8 @@ redirect_from:
   <img class="ugo-portrait" src="{{ '/images/bw_photo.jpg' | relative_url }}" alt="Dr Ugochukwu Akpudo" width="300" height="300" fetchpriority="high">
 
 
-<section class="ugo-proof" aria-label="Career highlights">
-
-  <!-- Publications -->
-  <div class="ugo-stat">
-    <svg class="ugo-stat-icon" 
-         viewBox="0 0 24 24" 
-         fill="none" 
-         stroke="currentColor" 
-         stroke-width="1.5" 
-         stroke-linecap="round" 
-         stroke-linejoin="round"
-         aria-hidden="true">
-      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-      <path d="M8 7h8M8 11h6"/>
-    </svg>
-
-    <strong>40+</strong>
-    <span>Research Publications</span>
-    <small>Peer-reviewed research</small>
-  </div>
-
-  <!-- Research Impact -->
-  <div class="ugo-stat">
-    <svg class="ugo-stat-icon" 
-         viewBox="0 0 24 24" 
-         fill="none" 
-         stroke="currentColor" 
-         stroke-width="1.5" 
-         stroke-linecap="round" 
-         stroke-linejoin="round"
-         aria-hidden="true">
-      <path d="M3 3v18h18"/>
-      <path d="m6 15 5-5 4 4 6-8"/>
-      <path d="M16 6h5v5"/>
-    </svg>
-
-    <strong>14</strong>
-    <span>H-index</span>
-    <small>Research citation impact</small>
-  </div>
-
-  <!-- Publication Excellence -->
-  <div class="ugo-stat">
-    <svg class="ugo-stat-icon" 
-         viewBox="0 0 24 24" 
-         fill="none" 
-         stroke="currentColor" 
-         stroke-width="1.5" 
-         stroke-linecap="round" 
-         stroke-linejoin="round"
-         aria-hidden="true">
-      <circle cx="12" cy="8" r="6"/>
-      <path d="M8.21 12.89 7 22l5-3 5 3-1.21-9.12"/>
-      <path d="m12 5 .9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 7.1l2-.3z"/>
-    </svg>
-
-    <strong>IEEE TPAMI</strong>
-    <span>Publication Excellence</span>
-    <small>CORE A* · Impact Factor 23.6</small>
-  </div>
-
 </section>
-
-
-
-
-<!-- </section>
-<section class="ugo-proof" aria-label="Career highlights"><div><strong>40+</strong><span>Publications</span></div><div><strong>14</strong><span>H-index</span></div><div><strong>IEEE TPAMI</strong><span>Published Work (CORE A* | Impact Factor: 23.6)</span></div></section> -->
+<section class="ugo-proof" aria-label="Career highlights"><div><strong>40+</strong><span>Publications</span></div><div><strong>14</strong><span>H-index</span></div><div><strong>IEEE TPAMI</strong><span>Publication Excellence</span><small>CORE A* · Impact Factor 23.6</small></div></section>
 
 
 
