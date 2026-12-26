@@ -34,9 +34,9 @@ redirect_from:
   <h2 id="enterprise-heading">Expertise beyond academia</h2>
   <div class="ugo-enterprise">
     <div class="ugo-enterprise-copy">
-      <p class="ugo-kicker">CO-DIRECTOR · OJIUGO</p>
+      <p class="ugo-kicker">MANAGING DIRECTOR · OJIUGO</p>
       <h3>Turning knowledge into practical impact.</h3>
-      <p>Alongside my academic work, I co-direct Ojiugo with Monique Ally, bringing technology, creativity, care and sustainability together to support people, businesses and communities.</p>
+      <p>Alongside my academic work, I manage Ojiugo, bringing technology, creativity, care and sustainability together to support people, businesses and communities.</p>
       <ul class="ugo-enterprise-services" aria-label="Ojiugo services">
         <li><a href="https://ojiugo.com.au/consulting/">AI &amp; engineering consulting</a></li>
         <li><a href="https://ojiugo.com.au/web-design/">Web design</a></li>
