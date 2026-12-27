@@ -13,7 +13,9 @@ redirect_from:
   <h2>Making AI interpretable, reliable and useful.</h2>
   <p class="ugo-lead">I develop trustworthy AI and intelligent engineering solutions, connecting research with real-world applications through education and enterprise.</p>
   <p class="ugo-muted">Brisbane, Australia · PhD, Artificial Intelligence</p>
-  <div class="ugo-actions"><a class="ugo-btn primary" href="{{ '/publications/' | relative_url }}">Explore research</a><a class="ugo-btn" href="{{ '/cv/' | relative_url }}">View CV</a><a class="ugo-btn" href="#enterprise">Enterprise</a></div></div>
+  <div class="ugo-actions"><a class="ugo-btn primary" href="{{ '/publications/' | relative_url }}">Explore research</a><a class="ugo-btn" href="{{ '/cv/' | relative_url }}">View CV</a><a class="ugo-btn" href="#enterprise">Explore Enterprise</a></div><a class="ugo-btn primary" href="#collaboration">
+  Discuss a Collaboration
+</a></div>
   <img class="ugo-portrait" src="{{ '/images/bw_photo.jpg' | relative_url }}" alt="Dr Ugochukwu Akpudo" width="300" height="300" fetchpriority="high">
 
 
@@ -47,7 +49,7 @@ redirect_from:
       <p>Our solar recovery initiative aims to extend the useful life of suitable solar panels and improve access to sustainable energy in underserved African communities.</p>
       <div class="ugo-actions">
         <a class="ugo-btn primary" href="https://ojiugo.com.au/" target="_blank" rel="noopener noreferrer">Explore Ojiugo ↗</a>
-        <a class="ugo-btn" href="{{ '/contact/' | relative_url }}">Discuss a collaboration</a>
+        <a class="ugo-btn" href="#collaboration">Discuss a collaboration</a>
       </div>
     </div>
     <figure class="ugo-enterprise-image">
@@ -58,7 +60,42 @@ redirect_from:
     </figure>
   </div>
 </section>
+
+
+
 <section class="ugo-section ugo-contact"><div><h2>Work with me</h2><p>Research collaborations, academic and industry opportunities, and enterprise partnerships.</p></div><a class="ugo-btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a></section>
+
+<section id="collaboration"
+         class="ugo-section"
+         style="scroll-margin-top:80px;">
+
+  <p class="ugo-kicker">LET'S COLLABORATE</p>
+
+  <h2>Turn ideas into meaningful outcomes.</h2>
+
+  <p class="ugo-muted">
+    Explore opportunities for research collaboration,
+    industry partnerships, AI and engineering innovation,
+    consulting and professional development.
+  </p>
+
+  <p>Schedule a complimentary 15-minute introductory call.</p>
+
+  <div class="calendly-inline-widget"
+       data-url="https://calendly.com/akpudougo/"
+       data-resize="true"
+       style="width:100%; height:750px;">
+  </div>
+
+  <script
+    src="https://assets.calendly.com/assets/external/widget.js"
+    type="text/javascript"
+    async>
+  </script>
+
+</section>
+
+
 </main>
 
 <style>
