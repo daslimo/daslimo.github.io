@@ -13,9 +13,9 @@ redirect_from:
   <h2>Making AI interpretable, reliable and useful.</h2>
   <p class="ugo-lead">I develop trustworthy AI and intelligent engineering solutions, connecting research with real-world applications through education and enterprise.</p>
   <p class="ugo-muted">Brisbane, Australia · PhD, Artificial Intelligence</p>
-  <div class="ugo-actions"><a class="ugo-btn primary" href="{{ '/publications/' | relative_url }}">Explore research</a><a class="ugo-btn" href="{{ '/cv/' | relative_url }}">View CV</a><a class="ugo-btn" href="#enterprise">Explore Enterprise</a></div><a class="ugo-btn primary" href="#collaboration">
-  Discuss a Collaboration
-</a></div>
+  <div class="ugo-actions"><a class="ugo-btn primary" href="{{ '/publications/' | relative_url }}">Explore research</a><a class="ugo-btn" href="{{ '/cv/' | relative_url }}">View CV</a><a class="ugo-btn" href="#enterprise">Explore Enterprise</a><a class="ugo-btn primary" href="#collaboration">
+  Let's Collaborate
+</a></div></div>
   <img class="ugo-portrait" src="{{ '/images/bw_photo.jpg' | relative_url }}" alt="Dr Ugochukwu Akpudo" width="300" height="300" fetchpriority="high">
 
 
@@ -48,8 +48,7 @@ redirect_from:
       </ul>
       <p>Our solar recovery initiative aims to extend the useful life of suitable solar panels and improve access to sustainable energy in underserved African communities.</p>
       <div class="ugo-actions">
-        <a class="ugo-btn primary" href="https://ojiugo.com.au/" target="_blank" rel="noopener noreferrer">Explore Ojiugo ↗</a>
-        <a class="ugo-btn" href="#collaboration">Discuss a collaboration</a>
+        <a class="ugo-btn primary" href="https://ojiugo.com.au/" target="_blank" rel="noopener noreferrer">Explore Ojiugo ↗</a><a class="ugo-btn" href="#collaboration">Discuss a collaboration</a>
       </div>
     </div>
     <figure class="ugo-enterprise-image">
@@ -63,7 +62,7 @@ redirect_from:
 
 
 
-<section class="ugo-section ugo-contact"><div><h2>Work with me</h2><p>Research collaborations, academic and industry opportunities, and enterprise partnerships.</p></div><a class="ugo-btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a></section>
+<!-- <section class="ugo-section ugo-contact"><div><h2>Work with me</h2><p>Research collaborations, academic and industry opportunities, and enterprise partnerships.</p></div><a class="ugo-btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a></section> -->
 
 <section id="collaboration"
          class="ugo-section"
@@ -79,7 +78,7 @@ redirect_from:
     consulting and professional development.
   </p>
 
-  <p>Schedule a complimentary 15-minute introductory call.</p>
+  <p><a class="ugo-btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a> or schedule a complimentary 15-minute introductory call below or .</p>
 
   <div class="calendly-inline-widget"
        data-url="https://calendly.com/akpudougo/"
