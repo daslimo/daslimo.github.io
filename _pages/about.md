@@ -55,7 +55,7 @@ redirect_from:
       <a href="https://ojiugo.com.au/sustainability/">
         <img src="https://ojiugo.com.au/assets/ojiugo/images/stock-solar.webp" alt="Concept illustration of solar panel recovery and clean energy access in Africa" width="1448" height="1086" loading="lazy" decoding="async">
       </a>
-      <figcaption>Illustration of Ojiugo’s intended solar reuse initiative.</figcaption>
+      <!-- <figcaption>Illustration of Ojiugo’s intended solar reuse initiative.</figcaption> -->
     </figure>
   </div>
 </section>
@@ -78,7 +78,7 @@ redirect_from:
     consulting and professional development.
   </p>
 
-  <p><a class="ugo-btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a> or schedule a complimentary 15-minute introductory call below or .</p>
+  <p><a class="ugo-btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a> or schedule a complimentary 15-minute introductory call below.</p>
 
   <div class="calendly-inline-widget"
        data-url="https://calendly.com/akpudougo/"
